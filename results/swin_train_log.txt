@@ -1,0 +1,138 @@
+=== INITIATING JOB ===
+=== current date     : Thu 04 Sep 2025 01:12:59 PM IST
+= Job-Name           : swin_train
+= Job-Command        : /home/gowthamaan/experiments/swin_cxr/swin.sh
+= Initial workdir    : /home/gowthamaan/experiments/swin_cxr
+= GPU                : NVIDIA RTX 3090
+======================
+Images exatracted.
+Available GPU count:1
+Epoch 1/250
+----------
+train Loss: 0.1617
+val Loss: 0.1502
+saving
+
+Epoch 2/250
+----------
+train Loss: 0.1489
+val Loss: 0.1495
+saving
+
+Epoch 3/250
+----------
+train Loss: 0.1449
+val Loss: 0.1462
+saving
+
+Epoch 4/250
+----------
+train Loss: 0.1414
+val Loss: 0.1442
+saving
+
+Epoch 5/250
+----------
+train Loss: 0.1383
+val Loss: 0.1449
+
+Epoch 6/250
+----------
+train Loss: 0.1351
+val Loss: 0.1440
+saving
+
+Epoch 7/250
+----------
+train Loss: 0.1316
+val Loss: 0.1482
+
+Epoch 8/250
+----------
+train Loss: 0.1275
+val Loss: 0.1466
+
+Epoch 9/250
+----------
+train Loss: 0.1226
+val Loss: 0.1525
+
+Early stopping triggered after 9 epochs.
+Training complete in 192m 31s
+Best val Loss: 0.1440
+0 images processed.
+320 images processed.
+640 images processed.
+960 images processed.
+1280 images processed.
+1600 images processed.
+1920 images processed.
+2240 images processed.
+2560 images processed.
+2880 images processed.
+3200 images processed.
+3520 images processed.
+3840 images processed.
+4160 images processed.
+4480 images processed.
+4800 images processed.
+5120 images processed.
+5440 images processed.
+5760 images processed.
+6080 images processed.
+6400 images processed.
+6720 images processed.
+7040 images processed.
+7360 images processed.
+7680 images processed.
+8000 images processed.
+8320 images processed.
+8640 images processed.
+8960 images processed.
+9280 images processed.
+9600 images processed.
+9920 images processed.
+10240 images processed.
+10560 images processed.
+10880 images processed.
+11200 images processed.
+11520 images processed.
+11840 images processed.
+12160 images processed.
+12480 images processed.
+12800 images processed.
+13120 images processed.
+13440 images processed.
+13760 images processed.
+14080 images processed.
+14400 images processed.
+14720 images processed.
+15040 images processed.
+15360 images processed.
+15680 images processed.
+16000 images processed.
+16320 images processed.
+16640 images processed.
+16960 images processed.
+17280 images processed.
+17600 images processed.
+17920 images processed.
+18240 images processed.
+18560 images processed.
+18880 images processed.
+19200 images processed.
+19520 images processed.
+19840 images processed.
+20160 images processed.
+20480 images processed.
+20800 images processed.
+21120 images processed.
+21440 images processed.
+21760 images processed.
+22080 images processed.
+22400 images processed.
+=== JOB_STATISTICS ===
+=== current date     : Fri 13 Sep 2025 03:41:43 AM IST
+= Elapsed runtime    : 08:14:28:44
+= Total RAM usage    : 16.0 GiB of requested  GiB (%)   
+======================
